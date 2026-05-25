@@ -3,7 +3,7 @@
     "rewrite": "/index.html"
   },
   "auth": {
-    "rolesSource": "/.auth/roles",
+    "rolesSource": "DEFAULT",
     "identityProviders": {
       "azureActiveDirectory": {
         "registration": {
